@@ -1,10 +1,16 @@
 Default Ratios File:
 `2=3:2
+
 3=2:2:1
+
 4=5:4:3:3
+
 6=5:4:4:3:2:2
+
 7=4:4:3:3:2:2:2
-10=1:1:1:1:1:1:1:1:1:1`
+
+10=1:1:1:1:1:1:1:1:1:1
+`
 
 Explanation:
 Each entry in the configuration file is listed as a key and value pair.
@@ -24,13 +30,18 @@ Using the ratios listed above, you would explain format similar to this:
 
 `
 Set #43 - DARK CAVE Grass/Cave (rate=10)
+
 SEAKING Lv3 (20%)        HP 80  ATK 92  DEF 65  SPATK 65  SPDEF 80  SPEED 68 
-MISDREAVUS Lv2 (20%)     HP 60  ATK 60  DEF 60  SPATK 85  SPDEF 85  SPEED 85 
+
+MISDREAVUS Lv2 (20%)     HP 60  ATK 60  DEF 60  SPATK 85  SPDEF 85  SPEED 85
 TENTACRUEL Lv2 (15%)     HP 80  ATK 70  DEF 65  SPATK 80  SPDEF 120 SPEED 100
-SHUCKLE Lv4 (15%)        HP 20  ATK 10  DEF 230 SPATK 10  SPDEF 230 SPEED 5  
-FLAAFFY Lv2 (10%)        HP 70  ATK 55  DEF 55  SPATK 80  SPDEF 60  SPEED 45 
-BLASTOISE Lv4 (10%)      HP 79  ATK 83  DEF 100 SPATK 85  SPDEF 105 SPEED 78 
+
+SHUCKLE Lv4 (15%)        HP 20  ATK 10  DEF 230 SPATK 10  SPDEF 230 SPEED 5 
+FLAAFFY Lv2 (10%)        HP 70  ATK 55  DEF 55  SPATK 80  SPDEF 60  SPEED 45
+
+BLASTOISE Lv4 (10%)      HP 79  ATK 83  DEF 100 SPATK 85  SPDEF 105 SPEED 78
 SANDSLASH Lv4 (10%)      HP 75  ATK 100 DEF 110 SPATK 45  SPDEF 55  SPEED 65 
+
 
 Set #152 - FUCHSIA CITY Surfing (rate=5)
 FLAAFFY Lv20 (40%)       HP 70  ATK 55  DEF 55  SPATK 80  SPDEF 60  SPEED 45 
